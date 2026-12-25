@@ -2,22 +2,17 @@
 
 给 Windows 上的 Codex 桌面端添加动态壁纸。可以使用本地图片、视频和 Steam 创意工坊场景，也可以通过龙动画入口查看任务状态、打开壁纸设置。
 
-**[下载 0.13.0 Windows 安装包（ZIP）](https://raw.githubusercontent.com/Ricardo-Zhong/codex-wallpaper-engine/7b34391f595ad54a606c2acbb6fc43f5c5940c34/Codex-Wallpaper-Engine-0.13.0-Windows.zip)**
+**[下载 0.14.3 Windows 安装包（ZIP）](./Codex-Wallpaper-Engine-0.14.3-Windows.zip?raw=true)**
 
-## 首次安装
+## 安装或升级
 
-1. 安装 **Microsoft Store 版 Codex 桌面端**和 **Node.js 22.12.0 或更高版本**。打开 Windows PowerShell，运行 `node --version` 确认版本。
-2. 下载上方 ZIP，右键选择 **全部解压**。进入能看到 `Install.ps1` 的文件夹，在此处打开 Windows PowerShell。
-3. 先运行检查命令。看到 `Package and prerequisites OK` 后，再运行安装命令。
+1. 准备 **Microsoft Store 版 Codex 桌面端**和 **Node.js 22.12.0 或更高版本**。可以用 PowerShell 运行 `node --version` 查看版本。
+2. 下载 ZIP 后选择 **全部解压**，保持 `WallpaperSetup.exe` 和 `payload` 文件夹处于同一级目录。
+3. 运行 `WallpaperSetup.exe`，确认检查结果正常，再点 **安装 / 升级**。安装程序未签名。公司电脑请先确认允许使用此程序和本地调试端口。
+4. 保存当前工作，从系统托盘完全退出 Codex。首次安装后使用桌面上的 **Codex Wallpaper** 快捷方式。升级后继续使用原来的壁纸联动快捷方式。
 
-   ```powershell
-   .\Install.ps1 -CheckOnly
-   .\Install.ps1
-   ```
+升级会保留现有设置和壁纸。首次安装的包内附有使用说明、许可和安装程序源码。
 
-4. 安装成功后，桌面会出现 **Codex Wallpaper** 快捷方式。保存当前工作，从系统托盘完全退出正在运行的 Codex，再双击这个快捷方式。
-
-安装按当前 Windows 用户生效。遇到已有插件目录、个人数据目录或同名快捷方式时，安装脚本会停止，以保护原文件。升级前请备份设置和上传的素材。公司电脑需允许使用本地调试端口；遇到脚本策略限制，请联系管理员。
 
 ## 平时点哪个图标？
 
